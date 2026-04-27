@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>⚽ Latvijas Futbols  -  Galerija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚽ Latvijas Futbola Galerija</h1>
+    <nav>
+        <a href="index.html">Sākums</a>
+        <a href="par.html">Vēsture</a>
+        <a href="galerija.html">Galerija</a>
+        <a href="forma.html">Pieteikšanās</a>
+        <a href="grafiks.html">Grafiks</a>
+    </nav>
+</header>
+
+<main>
+
+    <h1>Latvijas futbola izlases bildes</h1>
+
+    <div class="gallery">
+        <img src="bildes/image9.jpg" onclick="openImg(this)">
+        <img src="bildes/image8.jpg" onclick="openImg(this)">
+        <img src="bildes/image10.jpg" onclick="openImg(this)">
+    </div>
+
+    <h1>Manas bildes no spēlēm</h1>
+
+    <div class="gallery">
+        <img src="bildes/image6.jpg" onclick="openImg(this)">
+        <img src="bildes/image1.jpg" onclick="openImg(this)">
+        <img src="bildes/image3.jpg" onclick="openImg(this)">
+        </div>
+
+    <div class="gallery">
+        <img src="bildes/image4.jpg" onclick="openImg(this)">
+        <img src="bildes/image5.jpg" onclick="openImg(this)">
+         <img src="bildes/image7.jpg" onclick="openImg(this)">
+         </div>
+    </div>
+
+    <!-- PALIELINĀTĀ BILDE -->
+    <div id="popup" onclick="closeImg()">
+        <img id="popupImg">
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
